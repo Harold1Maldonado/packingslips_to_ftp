@@ -1,0 +1,17 @@
+2026-03-09 16:48:55,585 | INFO | ==== Packing Slips Export START ====
+2026-03-09 16:48:55,585 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-09 16:48:56,233 | INFO | Stores loaded: 15
+2026-03-09 16:48:56,234 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-09 16:48:57,518 | INFO | [tag=56239] Orders fetched: 92
+2026-03-09 16:48:57,518 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-09 16:48:58,515 | INFO | [tag=56240] Orders fetched: 46
+2026-03-09 16:48:58,516 | INFO | [TAGS] Split results: GOLF=92 CABINET=46 BOTH=0
+2026-03-09 16:48:59,793 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260309_1648.pdf pages=92
+2026-03-09 16:49:06,022 | INFO | Building HD_SUPPLY PDF for CABINET: orders=1 path=C:\Users\harol\Desktop\packing slip to ftp\exports\__TMP_CABINET_HDSUPPLY_20260309_1648.pdf
+2026-03-09 16:49:06,032 | INFO | build_hd_supply_pdf returned: 1
+2026-03-09 16:49:06,032 | INFO | Path exists after build: True
+2026-03-09 16:49:06,360 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260309_1648.pdf pages=46
+2026-03-09 16:49:27,388 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-09 16:49:53,424 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-09 16:50:19,477 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-09 16:50:45,502 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond

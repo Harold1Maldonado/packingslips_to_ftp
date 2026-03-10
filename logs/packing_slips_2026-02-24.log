@@ -1,0 +1,164 @@
+2026-02-24 17:17:04,234 | INFO | ==== Packing Slips Export START ====
+2026-02-24 17:17:04,889 | INFO | Stores loaded: 15
+2026-02-24 17:17:04,889 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 17:17:05,929 | INFO | [tag=56240] Orders fetched: 4
+2026-02-24 17:17:05,930 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 17:17:06,833 | INFO | [tag=56239] Orders fetched: 12
+2026-02-24 17:17:06,877 | INFO | GOLF pdf created: PACKINGSLIPS_GOLF_20260224_1717.pdf orders=4
+2026-02-24 17:17:06,877 | INFO | CABINET pdf created: PACKINGSLIPS_CABINET_20260224_1717.pdf orders=12
+2026-02-24 17:17:07,061 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 17:17:07,684 | INFO | Authentication (password) successful!
+2026-02-24 17:17:07,948 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 17:17:07,948 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260224_1717.pdf
+2026-02-24 17:17:08,878 | INFO | [chan 0] sftp session closed.
+2026-02-24 17:17:08,880 | INFO | SFTP upload complete
+2026-02-24 17:17:08,880 | INFO | Uploaded: PACKINGSLIPS_GOLF_20260224_1717.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 17:17:09,055 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 17:17:09,581 | INFO | Authentication (password) successful!
+2026-02-24 17:17:09,844 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 17:17:09,844 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260224_1717.pdf
+2026-02-24 17:17:10,801 | INFO | [chan 0] sftp session closed.
+2026-02-24 17:17:10,803 | INFO | SFTP upload complete
+2026-02-24 17:17:10,803 | INFO | Uploaded: PACKINGSLIPS_CABINET_20260224_1717.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 17:17:10,803 | INFO | ==== Packing Slips Export END ====
+2026-02-24 17:41:53,585 | INFO | ==== Packing Slips Export START ====
+2026-02-24 17:41:53,585 | INFO | Script path: C:\Users\harol\Desktop\packing slip to ftp\packingslips_to_ftp.py
+2026-02-24 17:41:53,586 | INFO | EXPORT_DIR: C:\Users\harol\Desktop\packing slip to ftp\exports
+2026-02-24 17:41:53,586 | INFO | LOG_FILE: C:\Users\harol\Desktop\packing slip to ftp\logs\packing_slips_2026-02-24.log
+2026-02-24 17:41:54,234 | INFO | Stores loaded: 15
+2026-02-24 17:41:54,234 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 17:41:55,104 | INFO | [tag=56240] Orders fetched: 4
+2026-02-24 17:41:55,104 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 17:41:55,950 | INFO | [tag=56239] Orders fetched: 7
+2026-02-24 17:41:55,999 | INFO | GOLF pdf created: PACKINGSLIPS_GOLF_20260224_1741.pdf orders=4
+2026-02-24 17:41:55,999 | INFO | CABINET pdf created: PACKINGSLIPS_CABINET_20260224_1741.pdf orders=7
+2026-02-24 17:41:56,174 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 17:41:56,704 | INFO | Authentication (password) successful!
+2026-02-24 17:41:56,966 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 17:41:56,966 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260224_1741.pdf
+2026-02-24 17:41:57,900 | INFO | [chan 0] sftp session closed.
+2026-02-24 17:41:57,900 | INFO | SFTP upload complete
+2026-02-24 17:41:57,901 | INFO | Uploaded: PACKINGSLIPS_GOLF_20260224_1741.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 17:41:58,075 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 17:41:58,601 | INFO | Authentication (password) successful!
+2026-02-24 17:41:58,864 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 17:41:58,865 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260224_1741.pdf
+2026-02-24 17:41:59,813 | INFO | [chan 0] sftp session closed.
+2026-02-24 17:41:59,813 | INFO | SFTP upload complete
+2026-02-24 17:41:59,813 | INFO | Uploaded: PACKINGSLIPS_CABINET_20260224_1741.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 17:41:59,813 | INFO | ==== Packing Slips Export END ====
+2026-02-24 18:35:03,919 | INFO | ==== Packing Slips Export START ====
+2026-02-24 18:35:03,919 | INFO | Script path: C:\Users\harol\Desktop\packing slip to ftp\packingslips_to_ftp.py
+2026-02-24 18:35:03,919 | INFO | EXPORT_DIR: C:\Users\harol\Desktop\packing slip to ftp\exports
+2026-02-24 18:35:03,920 | INFO | LOG_FILE: C:\Users\harol\Desktop\packing slip to ftp\logs\packing_slips_2026-02-24.log
+2026-02-24 18:35:03,920 | INFO | LOGO_DIR: C:\Users\harol\Desktop\packing slip to ftp\logos
+2026-02-24 18:35:04,507 | INFO | Stores loaded: 15
+2026-02-24 18:35:04,508 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 18:35:05,384 | INFO | [tag=56240] Orders fetched: 7
+2026-02-24 18:35:05,384 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 18:35:06,248 | INFO | [tag=56239] Orders fetched: 8
+2026-02-24 18:35:06,249 | WARNING | Logo not found for store 'Lowes': C:\Users\harol\Desktop\packing slip to ftp\logos\lowes.png
+2026-02-24 18:35:06,250 | WARNING | Logo not found for store 'The Home Depot': C:\Users\harol\Desktop\packing slip to ftp\logos\homedepot.png
+2026-02-24 18:35:06,251 | WARNING | Logo not found for store 'The Home Depot': C:\Users\harol\Desktop\packing slip to ftp\logos\homedepot.png
+2026-02-24 18:35:06,251 | WARNING | Logo not found for store 'The Home Depot': C:\Users\harol\Desktop\packing slip to ftp\logos\homedepot.png
+2026-02-24 18:35:06,252 | WARNING | Logo not found for store 'Xtreme Mats': C:\Users\harol\Desktop\packing slip to ftp\logos\xtreme.png
+2026-02-24 18:35:06,253 | WARNING | Logo not found for store 'Xtreme Mats': C:\Users\harol\Desktop\packing slip to ftp\logos\xtreme.png
+2026-02-24 18:35:06,254 | WARNING | Logo not found for store 'Xtreme Mats VIP': C:\Users\harol\Desktop\packing slip to ftp\logos\xtreme.png
+2026-02-24 18:35:06,276 | WARNING | Logo not found for store 'Amazon Store': C:\Users\harol\Desktop\packing slip to ftp\logos\amazon.png
+2026-02-24 18:35:06,277 | WARNING | Logo not found for store 'Amazon Store': C:\Users\harol\Desktop\packing slip to ftp\logos\amazon.png
+2026-02-24 18:35:06,278 | WARNING | Logo not found for store 'Amazon Store': C:\Users\harol\Desktop\packing slip to ftp\logos\amazon.png
+2026-02-24 18:35:06,278 | WARNING | Logo not found for store 'Xtreme Mats eBay 2.0': C:\Users\harol\Desktop\packing slip to ftp\logos\ebay.png
+2026-02-24 18:35:06,279 | WARNING | Logo not found for store 'Xtreme Mats eBay 2.0': C:\Users\harol\Desktop\packing slip to ftp\logos\ebay.png
+2026-02-24 18:35:06,280 | WARNING | Logo not found for store 'Xtreme Mats': C:\Users\harol\Desktop\packing slip to ftp\logos\xtreme.png
+2026-02-24 18:35:06,281 | WARNING | Logo not found for store 'Xtreme Mats': C:\Users\harol\Desktop\packing slip to ftp\logos\xtreme.png
+2026-02-24 18:35:06,282 | WARNING | Logo not found for store 'Xtreme Mats': C:\Users\harol\Desktop\packing slip to ftp\logos\xtreme.png
+2026-02-24 18:35:06,307 | INFO | GOLF pdf created: PACKINGSLIPS_GOLF_20260224_1835.pdf orders=7
+2026-02-24 18:35:06,307 | INFO | CABINET pdf created: PACKINGSLIPS_CABINET_20260224_1835.pdf orders=8
+2026-02-24 18:35:06,481 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 18:35:07,062 | INFO | Authentication (password) successful!
+2026-02-24 18:35:07,321 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 18:35:07,322 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260224_1835.pdf
+2026-02-24 18:35:08,280 | INFO | [chan 0] sftp session closed.
+2026-02-24 18:35:08,280 | INFO | SFTP upload complete
+2026-02-24 18:35:08,280 | INFO | Uploaded: PACKINGSLIPS_GOLF_20260224_1835.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 18:35:08,454 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 18:35:08,980 | INFO | Authentication (password) successful!
+2026-02-24 18:35:09,240 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 18:35:09,240 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260224_1835.pdf
+2026-02-24 18:35:10,153 | INFO | [chan 0] sftp session closed.
+2026-02-24 18:35:10,154 | INFO | SFTP upload complete
+2026-02-24 18:35:10,154 | INFO | Uploaded: PACKINGSLIPS_CABINET_20260224_1835.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 18:35:10,154 | INFO | ==== Packing Slips Export END ====
+2026-02-24 18:54:42,863 | INFO | ==== Packing Slips Export START ====
+2026-02-24 18:54:42,864 | INFO | Script path: C:\Users\harol\Desktop\packing slip to ftp\packingslips_to_ftp.py
+2026-02-24 18:54:42,864 | INFO | .env path used: C:\Users\harol\Desktop\packing slip to ftp\.env exists=True
+2026-02-24 18:54:42,864 | INFO | ENV LOGO_DIR raw: C:\logos
+2026-02-24 18:54:42,864 | INFO | LOGO_DIR resolved: C:\logos
+2026-02-24 18:54:42,864 | INFO | EXPORT_DIR: C:\Users\harol\Desktop\packing slip to ftp\exports
+2026-02-24 18:54:42,864 | INFO | LOG_FILE: C:\Users\harol\Desktop\packing slip to ftp\logs\packing_slips_2026-02-24.log
+2026-02-24 18:54:42,865 | INFO | Logo files found (14): Shopify.png, amazon.png, amazonca.png, amazonmx.png, bedbathandbeyond.png, ebay.png, hdpro.png, hdsupply.jpg, homedepot.png, houzz.png, lowes.png, walmart.png, wayfair.png, xtreme.png
+2026-02-24 18:54:43,472 | INFO | Stores loaded: 15
+2026-02-24 18:54:43,472 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 18:54:44,387 | INFO | [tag=56240] Orders fetched: 10
+2026-02-24 18:54:44,388 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 18:54:45,327 | INFO | [tag=56239] Orders fetched: 9
+2026-02-24 18:54:45,488 | INFO | GOLF pdf created: PACKINGSLIPS_GOLF_20260224_1854.pdf orders=10
+2026-02-24 18:54:45,488 | INFO | CABINET pdf created: PACKINGSLIPS_CABINET_20260224_1854.pdf orders=9
+2026-02-24 18:54:45,662 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 18:54:46,189 | INFO | Authentication (password) successful!
+2026-02-24 18:54:46,448 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 18:54:46,448 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260224_1854.pdf
+2026-02-24 18:54:47,641 | INFO | [chan 0] sftp session closed.
+2026-02-24 18:54:47,641 | INFO | SFTP upload complete
+2026-02-24 18:54:47,642 | INFO | Uploaded: PACKINGSLIPS_GOLF_20260224_1854.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 18:54:47,816 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 18:54:48,340 | INFO | Authentication (password) successful!
+2026-02-24 18:54:48,600 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 18:54:48,600 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260224_1854.pdf
+2026-02-24 18:54:49,716 | INFO | [chan 0] sftp session closed.
+2026-02-24 18:54:49,717 | INFO | SFTP upload complete
+2026-02-24 18:54:49,717 | INFO | Uploaded: PACKINGSLIPS_CABINET_20260224_1854.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 18:54:49,717 | INFO | ==== Packing Slips Export END ====
+2026-02-24 19:00:29,331 | INFO | ==== Packing Slips Export START ====
+2026-02-24 19:00:29,331 | INFO | Script path: C:\Users\harol\Desktop\packing slip to ftp\packingslips_to_ftp.py
+2026-02-24 19:00:29,331 | INFO | .env path used: C:\Users\harol\Desktop\packing slip to ftp\.env exists=True
+2026-02-24 19:00:29,331 | INFO | ENV LOGO_DIR raw: C:\logos
+2026-02-24 19:00:29,332 | INFO | LOGO_DIR resolved: C:\logos
+2026-02-24 19:00:29,332 | INFO | EXPORT_DIR: C:\Users\harol\Desktop\packing slip to ftp\exports
+2026-02-24 19:00:29,332 | INFO | LOG_FILE: C:\Users\harol\Desktop\packing slip to ftp\logs\packing_slips_2026-02-24.log
+2026-02-24 19:00:29,332 | INFO | Logo files found (14): Shopify.png, amazon.png, amazonca.png, amazonmx.png, bedbathandbeyond.png, ebay.png, hdpro.png, hdsupply.jpg, homedepot.png, houzz.png, lowes.png, walmart.png, wayfair.png, xtreme.png
+2026-02-24 19:00:29,938 | INFO | Stores loaded: 15
+2026-02-24 19:00:29,938 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 19:00:30,845 | INFO | [tag=56240] Orders fetched: 10
+2026-02-24 19:00:30,845 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 19:00:31,644 | INFO | [tag=56239] Orders fetched: 9
+2026-02-24 19:07:15,090 | INFO | ==== Packing Slips Export START ====
+2026-02-24 19:07:15,091 | INFO | Script path: C:\Users\harol\Desktop\packing slip to ftp\packingslips_to_ftp.py
+2026-02-24 19:07:15,091 | INFO | .env path used: C:\Users\harol\Desktop\packing slip to ftp\.env exists=True
+2026-02-24 19:07:15,091 | INFO | ENV LOGO_DIR raw: C:\logos
+2026-02-24 19:07:15,091 | INFO | LOGO_DIR resolved: C:\logos
+2026-02-24 19:07:15,091 | INFO | EXPORT_DIR: C:\Users\harol\Desktop\packing slip to ftp\exports
+2026-02-24 19:07:15,091 | INFO | LOG_FILE: C:\Users\harol\Desktop\packing slip to ftp\logs\packing_slips_2026-02-24.log
+2026-02-24 19:07:15,092 | INFO | Logo files found (14): Shopify.png, amazon.png, amazonca.png, amazonmx.png, bedbathandbeyond.png, ebay.png, hdpro.png, hdsupply.jpg, homedepot.png, houzz.png, lowes.png, walmart.png, wayfair.png, xtreme.png
+2026-02-24 19:07:15,665 | INFO | Stores loaded: 15
+2026-02-24 19:07:15,665 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 19:07:16,580 | INFO | [tag=56240] Orders fetched: 10
+2026-02-24 19:07:16,581 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-02-24 19:07:17,404 | INFO | [tag=56239] Orders fetched: 9
+2026-02-24 19:07:17,556 | INFO | GOLF pdf created: PACKINGSLIPS_GOLF_20260224_1907.pdf orders=10
+2026-02-24 19:07:17,556 | INFO | CABINET pdf created: PACKINGSLIPS_CABINET_20260224_1907.pdf orders=9
+2026-02-24 19:07:17,731 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 19:07:18,305 | INFO | Authentication (password) successful!
+2026-02-24 19:07:18,565 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 19:07:18,565 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260224_1907.pdf
+2026-02-24 19:07:19,735 | INFO | [chan 0] sftp session closed.
+2026-02-24 19:07:19,736 | INFO | SFTP upload complete
+2026-02-24 19:07:19,736 | INFO | Uploaded: PACKINGSLIPS_GOLF_20260224_1907.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 19:07:19,911 | INFO | Connected (version 2.0, client FILES.COM)
+2026-02-24 19:07:20,435 | INFO | Authentication (password) successful!
+2026-02-24 19:07:20,694 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-02-24 19:07:20,694 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260224_1907.pdf
+2026-02-24 19:07:21,779 | INFO | [chan 0] sftp session closed.
+2026-02-24 19:07:21,780 | INFO | SFTP upload complete
+2026-02-24 19:07:21,780 | INFO | Uploaded: PACKINGSLIPS_CABINET_20260224_1907.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-02-24 19:07:21,780 | INFO | ==== Packing Slips Export END ====

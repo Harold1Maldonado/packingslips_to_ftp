@@ -1,0 +1,369 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"/>
+
+<style>
+@page { size: Letter landscape; margin: 0.25in; }
+
+html,body{
+  margin:0; padding:0;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+*{ box-sizing:border-box; }
+
+table{ border-collapse:collapse; border-color:#000; }
+td{ padding:0.05in; vertical-align:top; }
+
+.b2{ border:2px solid #000; }
+.gray{ background:#b3b3b3; font-weight:bold; }
+
+.left{ float:left; width:60%; }
+.right{ float:right; width:38%; }
+.clear{ clear:both; height:0; line-height:0; }
+
+/* ---- PAGE WRAPPER (1 page) ---- */
+.slip{
+  height: 8.0in;           /* printable height for Letter landscape with 0.25in margins */
+  position: relative;
+  overflow: hidden;         /* prevents a second page */
+  padding-bottom: 1.40in;   /* reserved space for footer return form */
+}
+
+/* ---- LOGO ---- */
+.logo img{ width:130px; height:auto; }
+
+/* ---- Header text ---- */
+.site{ margin-bottom:0.08in; font-size:12px; }
+.phone{ font-size:18px; font-weight:bold; margin-bottom:0.05in; }
+.hours{ font-size:11px; }
+.thank{ margin-top:0.08in; font-size:13px; }
+
+/* ---- Ship/Message ---- */
+.ship{ width:48%; }
+.gap4{ width:4%; }
+.msg{ width:48%; }
+.box1{ border:1px solid #000; }
+
+/* ---- Items ---- */
+.items-wrap{ margin-top:0.10in; }
+.items{
+  width:100%;
+  table-layout:fixed;
+  font-size:10px;
+}
+.items thead td{
+  border:2px solid #000;
+  background:#b3b3b3;
+  font-weight:bold;
+}
+.items tbody td{
+  border-left:2px solid #000;
+  border-right:2px solid #000;
+}
+.items tbody tr:last-child td{
+  border-bottom:2px solid #000;
+}
+
+/* Keep row height reasonable (helps keep layout stable) */
+.items tbody td{ padding-top:0.035in; padding-bottom:0.035in; }
+
+.w15{width:10%}
+.w30{width:45%}
+.w25{width:25%}
+
+/* ---- POLICY (FULL TEXT) ---- */
+.policy{
+  font-size:9px;
+  line-height:1.02;
+}
+.policy-title{
+  text-align:center;
+  text-decoration:underline;
+  font-weight:bold;
+  font-size:17px;
+  margin:0.06in 0 0.08in 0;
+}
+.policy-center{
+  text-align:center;
+  font-weight:bold;
+  margin-bottom:0.08in;
+  font-size:11px;
+}
+.policy ul{
+  margin:0;
+  padding-left:0.22in;
+}
+.policy ul li{ margin-bottom:0.06in; }
+.policy ol{
+  margin:0;
+  padding-left:0.22in;
+}
+.policy ol li{ font-weight:bold; margin-bottom:0.10in; }
+.policy ol li span{ font-weight:normal; }
+
+/* Reserve QR space at bottom-right of OPTIONS */
+.policy-options{
+  position:relative;
+  padding-bottom:0.85in; /* deja sitio al QR pero no roba tanto */
+  font-size:8px;      /* tamaño del texto */
+  line-height:1.02;
+}
+.qr{
+  position:absolute;
+  right:0.12in;
+  bottom:0.12in;
+  width:56px;
+  height:56px;
+}
+
+/* ---- FOOTER: RETURN FORM pinned ---- */
+.return-cut{
+  position:absolute;
+  left:0; right:0; bottom:0;
+  border-top:2px dashed #000;
+  padding-top:0.04in;
+  background:#fff; /* ensures clean overlay if needed */
+}
+.return-title{
+  text-align:center;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:0.04in;
+}
+.return-table{
+  width:100%;
+  table-layout:fixed;
+  font-size:9px;
+}
+.return-table td{
+  border:2px solid #000;
+  padding:0.025in;      /* más alto para escribir */
+  height:0.20in;       /* fuerza altura de cada fila */
+  font-size:9px;
+}
+.return-head td{
+  background:#b3b3b3;
+  font-weight:bold;
+}
+
+.reasons{
+  width:48%;
+  font-size:10px;
+  margin-top:0.06in;
+}
+.thanks{
+  text-align:center;
+  font-size:16px;
+  margin-top:0.08in;
+}
+.barcode{
+  text-align:center;
+  margin-top:0.06in;
+}
+.barcode img{ height:48px; }
+</style>
+</head>
+
+<body>
+<div class="slip">
+
+  <!-- LEFT COLUMN -->
+  <div class="left">
+
+    <!-- header row: logo/site + order by/meta -->
+    <table style="width:100%">
+      <tr>
+        <td style="width:60%" valign="top">
+          <table style="width:100%">
+            <tr>
+              <td class="logo" style="width:25%" valign="top">
+                {% if store_logo_data_uri %}
+                  <img src="{{ store_logo_data_uri }}" alt="logo">
+                {% endif %}
+              </td>
+              <td style="width:75%" valign="top">
+                <div class="site">{{ store_website }}</div>
+                <div class="phone">{{ store_phone }}</div>
+                <div class="hours">{{ store_hours }}</div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2"><div class="thank">{{ thank_you }}</div></td>
+            </tr>
+          </table>
+        </td>
+
+        <td style="width:40%" valign="top">
+          <table class="b2" style="width:100%; margin-bottom:0.06in">
+            <tr><td class="gray" style="border-bottom:2px solid #000">Order by:</td></tr>
+            <tr><td style="height:0.50in">{{ buyer_name }}</td></tr>
+          </table>
+
+          <table class="b2" style="width:100%">
+            <tr>
+              <td style="font-size:12px; line-height:1.20">
+                <div>Customer Order #: {{ customer_order_number }}</div>
+                <div>Purchase Order #: {{ purchase_order_number }}</div>
+                <div>Date: {{ order_date }}</div>
+                <div>Ship Via: {{ ship_via }}</div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <!-- ship/message row -->
+    <table style="width:100%; margin-top:0.10in">
+      <tr>
+        <td class="ship" valign="top">
+          <table class="box1" style="width:100%">
+            <tr><td class="gray">Ship to:</td></tr>
+            <tr>
+              <td style="height:1.00in; font-size:12px; line-height:1.20">
+                {% for ln in ship_to %}<div>{{ ln }}</div>{% endfor %}
+              </td>
+            </tr>
+          </table>
+        </td>
+        <td class="gap4"></td>
+        <td class="msg" valign="top">
+          <table class="box1" style="width:100%">
+            <tr><td class="gray">Message:</td></tr>
+            <tr>
+              <td style="height:1.00in; font-size:12px; line-height:1.20">
+                <div>{{ gift_message }}</div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <!-- items -->
+    <div class="items-wrap">
+      <table class="items">
+        <thead>
+          <tr>
+            <td class="w15">MFPN</td>
+            <td class="w15">Internet Number</td>
+            <td class="w30">Item Description</td>
+            <td class="w25">SKU</td>
+            <td class="w15">Qty Shipped</td>
+          </tr>
+        </thead>
+        <tbody>
+          {% for it in items %}
+          <tr>
+            <td class="w15">{{ it.mfpn }}</td>
+            <td class="w15">{{ it.internet_number }}</td>
+            <td class="w30">{{ it.description }}</td>
+            <td class="w25">{{ it.sku }}</td>
+            <td class="w15">{{ it.qty_shipped }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN: POLICY -->
+  <div class="right">
+    <table class="b2 policy" style="width:100%">
+      <tr>
+        <td style="border-bottom:2px solid #000">
+          <div class="policy-title">Return Policy Basics</div>
+          <div class="policy-center">
+            For our complete return policy, visit: www.homedepot.com/returns
+          </div>
+          <ul>
+            <li>Most merchandise must be returned within 90 days in unused, like-new condition, unless noted in our return policy exceptions on homedepot.com.</li>
+            <li>Return all items using the original packaging, if available.</li>
+            <li>Refunds will be credited back to the original form of payment within 3-5 business days of carrier pick-up or return in store.</li>
+            <li>Expedited shipping costs will not be paid by The Home Depot when returning an item due to general dissatisfaction or buyer’s remorse.</li>
+            <li>Home Depot return policies apply only to items purchased from The Home Depot (in store or online at homedepot.com). Items purchased from a third-party or marketplace seller, but shipped by The Home Depot, must be returned to the selling party in accordance with their return policies. For more information, refer to our return policy exceptions on homedepot.com.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="policy-options">
+          <div class="policy-title">3 Easy Options to Return</div>
+          <ol type="A">
+            <li>Take it to your nearest Home Depot Store.<br>
+              <span>Bring your shipping confirmation email or packing slip containing the Customer Order number and the credit card you used for the purchase.</span>
+            </li>
+            <li>Visit www.homedepot.com/returns to begin the return process.<br>
+              <span>For items eligible to return online, you can start the return process by selecting the "Return Items" button. If the item qualifies, you will receive a shipping label by email to print and attach to your return package. Pack the item properly and take it to your nearest UPS store or drop box.</span>
+            </li>
+            <li>Call us at 1-800-430-3376.<br>
+              <span>A Customer Support Associate can get your return started for you, or advise you on your other options. Original, standard shipping charges will be fully refunded for all returns regardless of return reason. Items must be returned completely, including all components, for a full refund.</span>
+            </li>
+          </ol>
+
+          <div class="policy-title">**IMPORTANT**</div>
+          <div style="text-align:center;">
+            Federal law prohibits items that use flammable liquids or gas from being returned through the mail. Custom-made products, such as paint samples and custom-cut blinds, are not eligible for return.
+          </div>
+
+          {% if qr_data_uri %}
+            <img class="qr" src="{{ qr_data_uri }}" alt="qr">
+          {% endif %}
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="clear"></div>
+
+  <!-- FOOTER: RETURN FORM pinned -->
+  <div class="return-cut">
+    <div class="return-title">Return Form - Please detach and return with items</div>
+
+   <table class="return-table">
+  <tr class="return-head">
+    <td style="width:13%">SKU</td>
+    <td style="width:13%">MFG Part #</td>
+    <td style="width:50%">Item Description</td>
+    <td style="width:12%">Qty Returned</td>
+    <td style="width:12%">Return Code</td>
+  </tr>
+
+  <!-- 3 blank lines -->
+  <tr><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+    <table class="reasons">
+      <tr><td colspan="2"><b>Reason Code Options:</b></td></tr>
+      <tr>
+        <td>
+          01 = Defective Merchandise<br>
+          09 = Damaged Merchandise<br>
+          12 = Late Delivery
+        </td>
+        <td>
+          13 = Received Wrong Product<br>
+          14 = Changed Mind/Didn't Like<br>
+          15 = Ordered Wrong Product
+        </td>
+      </tr>
+    </table>
+
+    <div class="thanks">{{ footer_thanks }}</div>
+
+    <div class="barcode">
+      {% if barcode_data_uri %}
+        <img src="{{ barcode_data_uri }}" alt="barcode">
+      {% endif %}
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

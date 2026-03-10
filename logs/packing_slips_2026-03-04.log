@@ -1,0 +1,309 @@
+2026-03-04 00:04:51,175 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:04:51,175 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:04:51,754 | INFO | Stores loaded: 15
+2026-03-04 00:04:51,754 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:04:52,518 | INFO | [tag=56239] Orders fetched: 12
+2026-03-04 00:04:52,519 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:04:53,283 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:04:53,283 | INFO | [TAGS] Split results: GOLF=12 CABINET=10 BOTH=0
+2026-03-04 00:04:53,496 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0004.pdf pages=12
+2026-03-04 00:04:54,708 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0004.pdf pages=10
+2026-03-04 00:04:54,883 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:04:55,474 | INFO | Authentication (password) successful!
+2026-03-04 00:04:55,735 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:04:55,735 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0004.pdf
+2026-03-04 00:04:56,891 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:04:56,891 | INFO | SFTP upload complete
+2026-03-04 00:04:56,891 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0004.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:04:57,066 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:04:57,591 | INFO | Authentication (password) successful!
+2026-03-04 00:04:57,851 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:04:57,851 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0004.pdf
+2026-03-04 00:04:59,612 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:04:59,612 | INFO | SFTP upload complete
+2026-03-04 00:04:59,612 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0004.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:04:59,612 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:11:34,589 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:11:34,589 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:11:35,220 | INFO | Stores loaded: 15
+2026-03-04 00:11:35,220 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:11:36,084 | INFO | [tag=56239] Orders fetched: 12
+2026-03-04 00:11:36,084 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:11:36,854 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:11:36,854 | INFO | [TAGS] Split results: GOLF=12 CABINET=10 BOTH=0
+2026-03-04 00:11:37,073 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0011.pdf pages=12
+2026-03-04 00:11:38,259 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0011.pdf pages=10
+2026-03-04 00:11:38,433 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:11:38,957 | INFO | Authentication (password) successful!
+2026-03-04 00:11:39,217 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:11:39,217 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0011.pdf
+2026-03-04 00:11:40,412 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:11:40,413 | INFO | SFTP upload complete
+2026-03-04 00:11:40,413 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0011.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:11:40,586 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:11:41,108 | INFO | Authentication (password) successful!
+2026-03-04 00:11:41,366 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:11:41,366 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0011.pdf
+2026-03-04 00:11:42,713 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:11:42,713 | INFO | SFTP upload complete
+2026-03-04 00:11:42,714 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0011.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:11:42,714 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:23:51,638 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:23:51,639 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:23:52,257 | INFO | Stores loaded: 15
+2026-03-04 00:23:52,258 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:23:53,108 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:23:53,108 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:23:53,895 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:23:53,895 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:23:54,173 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0023.pdf pages=17
+2026-03-04 00:23:55,336 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0023.pdf pages=10
+2026-03-04 00:23:55,509 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:23:56,034 | INFO | Authentication (password) successful!
+2026-03-04 00:23:56,294 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:23:56,294 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0023.pdf
+2026-03-04 00:23:57,603 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:23:57,604 | INFO | SFTP upload complete
+2026-03-04 00:23:57,604 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0023.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:23:57,778 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:23:58,300 | INFO | Authentication (password) successful!
+2026-03-04 00:23:58,558 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:23:58,558 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0023.pdf
+2026-03-04 00:23:59,858 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:23:59,858 | INFO | SFTP upload complete
+2026-03-04 00:23:59,858 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0023.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:23:59,858 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:28:53,371 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:28:53,371 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:28:53,967 | INFO | Stores loaded: 15
+2026-03-04 00:28:53,967 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:28:54,839 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:28:54,839 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:28:55,632 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:28:55,632 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:28:55,909 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0028.pdf pages=17
+2026-03-04 00:28:57,098 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0028.pdf pages=10
+2026-03-04 00:28:57,271 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:28:57,794 | INFO | Authentication (password) successful!
+2026-03-04 00:28:58,053 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:28:58,053 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0028.pdf
+2026-03-04 00:28:59,355 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:28:59,356 | INFO | SFTP upload complete
+2026-03-04 00:28:59,356 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0028.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:28:59,529 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:29:00,049 | INFO | Authentication (password) successful!
+2026-03-04 00:29:00,307 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:29:00,307 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0028.pdf
+2026-03-04 00:29:01,631 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:29:01,632 | INFO | SFTP upload complete
+2026-03-04 00:29:01,632 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0028.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:29:01,632 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:29:45,529 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:29:45,529 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:29:46,098 | INFO | Stores loaded: 15
+2026-03-04 00:29:46,098 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:29:46,964 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:29:46,964 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:29:47,744 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:29:47,744 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:29:48,023 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0029.pdf pages=17
+2026-03-04 00:29:49,204 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0029.pdf pages=10
+2026-03-04 00:29:49,378 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:29:49,903 | INFO | Authentication (password) successful!
+2026-03-04 00:29:50,163 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:29:50,163 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0029.pdf
+2026-03-04 00:29:51,340 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:29:51,341 | INFO | SFTP upload complete
+2026-03-04 00:29:51,341 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0029.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:29:51,514 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:29:52,039 | INFO | Authentication (password) successful!
+2026-03-04 00:29:52,297 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:29:52,298 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0029.pdf
+2026-03-04 00:29:53,583 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:29:53,583 | INFO | SFTP upload complete
+2026-03-04 00:29:53,583 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0029.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:29:53,583 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:31:03,733 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:31:03,734 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:31:04,316 | INFO | Stores loaded: 15
+2026-03-04 00:31:04,316 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:31:05,140 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:31:05,140 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:31:05,918 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:31:05,919 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:31:06,194 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0031.pdf pages=17
+2026-03-04 00:31:07,378 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0031.pdf pages=10
+2026-03-04 00:31:07,551 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:31:08,076 | INFO | Authentication (password) successful!
+2026-03-04 00:31:08,334 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:31:08,334 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0031.pdf
+2026-03-04 00:31:09,727 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:31:09,727 | INFO | SFTP upload complete
+2026-03-04 00:31:09,728 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0031.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:31:09,903 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:31:10,426 | INFO | Authentication (password) successful!
+2026-03-04 00:31:10,686 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:31:10,686 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0031.pdf
+2026-03-04 00:31:12,170 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:31:12,171 | INFO | SFTP upload complete
+2026-03-04 00:31:12,171 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0031.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:31:12,171 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:31:46,615 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:31:46,615 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:31:47,205 | INFO | Stores loaded: 15
+2026-03-04 00:31:47,205 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:31:48,040 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:31:48,040 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:31:48,827 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:31:48,827 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:31:49,108 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0031.pdf pages=17
+2026-03-04 00:33:02,756 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:33:02,757 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:33:03,332 | INFO | Stores loaded: 15
+2026-03-04 00:33:03,332 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:33:04,166 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:33:04,166 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:33:04,922 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:33:04,922 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:33:05,198 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0033.pdf pages=17
+2026-03-04 00:33:06,366 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0033.pdf pages=10
+2026-03-04 00:33:06,540 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:33:07,062 | INFO | Authentication (password) successful!
+2026-03-04 00:33:07,320 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:33:07,321 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0033.pdf
+2026-03-04 00:33:08,544 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:33:08,544 | INFO | SFTP upload complete
+2026-03-04 00:33:08,544 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0033.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:33:08,717 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:33:09,240 | INFO | Authentication (password) successful!
+2026-03-04 00:33:09,498 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:33:09,498 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0033.pdf
+2026-03-04 00:33:10,761 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:33:10,761 | INFO | SFTP upload complete
+2026-03-04 00:33:10,761 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0033.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:33:10,761 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:35:37,625 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:35:37,626 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:35:38,195 | INFO | Stores loaded: 15
+2026-03-04 00:35:38,196 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:35:39,043 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:35:39,043 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:35:39,802 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:35:39,802 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:35:40,085 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0035.pdf pages=17
+2026-03-04 00:35:41,280 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0035.pdf pages=10
+2026-03-04 00:35:41,453 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:35:42,033 | INFO | Authentication (password) successful!
+2026-03-04 00:35:42,293 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:35:42,293 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0035.pdf
+2026-03-04 00:35:43,518 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:35:43,518 | INFO | SFTP upload complete
+2026-03-04 00:35:43,518 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0035.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:35:43,692 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:35:44,215 | INFO | Authentication (password) successful!
+2026-03-04 00:35:44,474 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:35:44,474 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0035.pdf
+2026-03-04 00:35:45,779 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:35:45,779 | INFO | SFTP upload complete
+2026-03-04 00:35:45,779 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0035.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:35:45,779 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:36:35,627 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:36:35,627 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:36:36,236 | INFO | Stores loaded: 15
+2026-03-04 00:36:36,236 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:36:37,104 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:36:37,104 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:36:37,865 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:36:37,865 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:36:38,149 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0036.pdf pages=17
+2026-03-04 00:36:39,318 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0036.pdf pages=10
+2026-03-04 00:36:39,491 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:36:40,014 | INFO | Authentication (password) successful!
+2026-03-04 00:36:40,273 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:36:40,273 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0036.pdf
+2026-03-04 00:36:41,433 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:36:41,434 | INFO | SFTP upload complete
+2026-03-04 00:36:41,434 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0036.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:36:41,607 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:36:42,130 | INFO | Authentication (password) successful!
+2026-03-04 00:36:42,389 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:36:42,389 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0036.pdf
+2026-03-04 00:36:43,697 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:36:43,698 | INFO | SFTP upload complete
+2026-03-04 00:36:43,698 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0036.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:36:43,698 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:41:32,167 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:41:32,167 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:41:32,801 | INFO | Stores loaded: 15
+2026-03-04 00:41:32,801 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:41:33,700 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:41:33,701 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:41:34,482 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:41:34,483 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:41:34,793 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0041.pdf pages=17
+2026-03-04 00:41:35,975 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0041.pdf pages=10
+2026-03-04 00:41:36,165 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:41:36,722 | INFO | Authentication (password) successful!
+2026-03-04 00:41:36,982 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:41:36,982 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0041.pdf
+2026-03-04 00:41:38,236 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:41:38,236 | INFO | SFTP upload complete
+2026-03-04 00:41:38,237 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0041.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:41:38,410 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:41:38,932 | INFO | Authentication (password) successful!
+2026-03-04 00:41:39,190 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:41:39,190 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0041.pdf
+2026-03-04 00:41:40,600 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:41:40,601 | INFO | SFTP upload complete
+2026-03-04 00:41:40,601 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0041.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:41:40,601 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:43:58,405 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:43:58,405 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:43:58,995 | INFO | Stores loaded: 15
+2026-03-04 00:43:58,995 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:43:59,840 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:43:59,840 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:44:00,636 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:44:00,636 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:44:00,921 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0044.pdf pages=17
+2026-03-04 00:44:02,101 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0044.pdf pages=8
+2026-03-04 00:44:02,276 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:44:02,799 | INFO | Authentication (password) successful!
+2026-03-04 00:44:03,058 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:44:03,058 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0044.pdf
+2026-03-04 00:44:04,290 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:44:04,291 | INFO | SFTP upload complete
+2026-03-04 00:44:04,291 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0044.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:44:04,464 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:44:04,988 | INFO | Authentication (password) successful!
+2026-03-04 00:44:05,246 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:44:05,246 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0044.pdf
+2026-03-04 00:44:06,564 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:44:06,565 | INFO | SFTP upload complete
+2026-03-04 00:44:06,565 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0044.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:44:06,565 | INFO | ==== Packing Slips Export END ====
+2026-03-04 00:45:32,461 | INFO | ==== Packing Slips Export START ====
+2026-03-04 00:45:32,462 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-04 00:45:33,058 | INFO | Stores loaded: 15
+2026-03-04 00:45:33,058 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:45:33,913 | INFO | [tag=56239] Orders fetched: 17
+2026-03-04 00:45:33,914 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-04 00:45:34,720 | INFO | [tag=56240] Orders fetched: 10
+2026-03-04 00:45:34,720 | INFO | [TAGS] Split results: GOLF=17 CABINET=10 BOTH=0
+2026-03-04 00:45:34,996 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260304_0045.pdf pages=17
+2026-03-04 00:45:36,169 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260304_0045.pdf pages=10
+2026-03-04 00:45:36,343 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:45:36,868 | INFO | Authentication (password) successful!
+2026-03-04 00:45:37,127 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:45:37,127 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_GOLF_20260304_0045.pdf
+2026-03-04 00:45:38,288 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:45:38,288 | INFO | SFTP upload complete
+2026-03-04 00:45:38,288 | INFO | Uploaded FINAL: PACKINGSLIPS_GOLF_20260304_0045.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:45:38,461 | INFO | Connected (version 2.0, client FILES.COM)
+2026-03-04 00:45:38,984 | INFO | Authentication (password) successful!
+2026-03-04 00:45:39,242 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-03-04 00:45:39,242 | INFO | SFTP upload start → /3pl/xtr/shipstation_orders/inbound/PACKINGSLIPS_CABINET_20260304_0045.pdf
+2026-03-04 00:45:40,679 | INFO | [chan 0] sftp session closed.
+2026-03-04 00:45:40,679 | INFO | SFTP upload complete
+2026-03-04 00:45:40,679 | INFO | Uploaded FINAL: PACKINGSLIPS_CABINET_20260304_0045.pdf -> /3pl/xtr/shipstation_orders/inbound
+2026-03-04 00:45:40,679 | INFO | ==== Packing Slips Export END ====

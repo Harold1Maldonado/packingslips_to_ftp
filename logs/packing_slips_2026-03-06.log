@@ -1,0 +1,170 @@
+2026-03-06 15:52:54,680 | INFO | ==== Packing Slips Export START ====
+2026-03-06 15:52:54,680 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 15:52:55,326 | INFO | Stores loaded: 15
+2026-03-06 15:52:55,326 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 15:52:56,170 | INFO | [tag=56239] Orders fetched: 25
+2026-03-06 15:52:56,171 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 15:52:56,958 | INFO | [tag=56240] Orders fetched: 12
+2026-03-06 15:52:56,958 | INFO | [TAGS] Split results: GOLF=25 CABINET=12 BOTH=0
+2026-03-06 15:52:57,377 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_1552.pdf pages=25
+2026-03-06 15:53:03,015 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_1552.pdf pages=12
+2026-03-06 15:53:24,050 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 15:53:50,079 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 15:54:16,134 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 15:54:42,164 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:03:12,222 | INFO | ==== Packing Slips Export START ====
+2026-03-06 16:03:12,222 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 16:03:12,892 | INFO | Stores loaded: 15
+2026-03-06 16:03:12,892 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 16:03:13,744 | INFO | [tag=56239] Orders fetched: 25
+2026-03-06 16:03:13,744 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 16:03:14,532 | INFO | [tag=56240] Orders fetched: 11
+2026-03-06 16:03:14,533 | INFO | [TAGS] Split results: GOLF=25 CABINET=11 BOTH=0
+2026-03-06 16:03:14,877 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_1603.pdf pages=25
+2026-03-06 16:03:16,008 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_1603.pdf pages=11
+2026-03-06 16:03:37,052 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:04:03,090 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:04:29,128 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:04:55,152 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:05:39,843 | INFO | ==== Packing Slips Export START ====
+2026-03-06 16:05:39,843 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 16:05:40,452 | INFO | Stores loaded: 15
+2026-03-06 16:05:40,452 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 16:05:41,569 | INFO | [tag=56239] Orders fetched: 25
+2026-03-06 16:05:41,569 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 16:05:42,350 | INFO | [tag=56240] Orders fetched: 11
+2026-03-06 16:05:42,351 | INFO | [TAGS] Split results: GOLF=25 CABINET=11 BOTH=0
+2026-03-06 16:05:42,699 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_1605.pdf pages=25
+2026-03-06 16:05:43,818 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_1605.pdf pages=11
+2026-03-06 16:06:04,856 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:06:30,896 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:06:56,942 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 16:07:22,990 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 19:10:19,521 | INFO | ==== Packing Slips Export START ====
+2026-03-06 19:10:19,522 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 19:10:20,176 | INFO | Stores loaded: 15
+2026-03-06 19:10:20,176 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 19:10:20,940 | INFO | [tag=56239] Orders fetched: 13
+2026-03-06 19:10:20,940 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 19:10:21,741 | INFO | [tag=56240] Orders fetched: 11
+2026-03-06 19:10:21,741 | INFO | [TAGS] Split results: GOLF=13 CABINET=11 BOTH=0
+2026-03-06 19:10:21,968 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_1910.pdf pages=13
+2026-03-06 19:10:23,162 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_1910.pdf pages=11
+2026-03-06 19:10:44,176 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 19:11:10,225 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 19:11:36,273 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 19:12:02,306 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:34:00,530 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:34:00,530 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:34:01,156 | INFO | Stores loaded: 15
+2026-03-06 20:34:01,156 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:34:01,912 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:34:01,912 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:34:02,908 | INFO | [tag=56240] Orders fetched: 6
+2026-03-06 20:34:02,908 | INFO | [TAGS] Split results: GOLF=8 CABINET=6 BOTH=0
+2026-03-06 20:34:03,160 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2034.pdf pages=8
+2026-03-06 20:34:08,685 | WARNING | Logo trim failed for hdsupply.jpg: cannot write mode RGBA as JPEG
+2026-03-06 20:35:51,720 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:35:51,720 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:35:52,324 | INFO | Stores loaded: 15
+2026-03-06 20:35:52,325 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:35:53,109 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:35:53,110 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:35:53,880 | INFO | [tag=56240] Orders fetched: 6
+2026-03-06 20:35:53,880 | INFO | [TAGS] Split results: GOLF=8 CABINET=6 BOTH=0
+2026-03-06 20:35:54,082 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2035.pdf pages=8
+2026-03-06 20:39:47,367 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:39:47,367 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:39:47,978 | INFO | Stores loaded: 15
+2026-03-06 20:39:47,978 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:39:48,758 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:39:48,758 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:39:49,573 | INFO | [tag=56240] Orders fetched: 6
+2026-03-06 20:39:49,573 | INFO | [TAGS] Split results: GOLF=8 CABINET=6 BOTH=0
+2026-03-06 20:39:49,762 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2039.pdf pages=8
+2026-03-06 20:39:50,795 | WARNING | HD_SUPPLY PDF was not created for CABINET
+2026-03-06 20:39:50,829 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_2039.pdf pages=5
+2026-03-06 20:40:11,874 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:40:37,914 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:41:03,944 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:41:29,976 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:46:01,741 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:46:01,741 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:46:02,332 | INFO | Stores loaded: 15
+2026-03-06 20:46:02,332 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:46:03,088 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:46:03,088 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:46:03,868 | INFO | [tag=56240] Orders fetched: 6
+2026-03-06 20:46:03,868 | INFO | [TAGS] Split results: GOLF=8 CABINET=6 BOTH=0
+2026-03-06 20:46:04,060 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2046.pdf pages=8
+2026-03-06 20:46:05,128 | INFO | Building HD_SUPPLY PDF for CABINET: orders=1 path=C:\Users\harol\Desktop\packing slip to ftp\exports\__TMP_CABINET_HDSUPPLY_20260306_2046.pdf
+2026-03-06 20:46:05,129 | INFO | build_hd_supply_pdf returned: None
+2026-03-06 20:46:05,129 | INFO | Path exists after build: False
+2026-03-06 20:46:05,129 | WARNING | HD_SUPPLY PDF was not created for CABINET
+2026-03-06 20:46:05,168 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_2046.pdf pages=5
+2026-03-06 20:46:26,190 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:46:52,223 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:47:18,239 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:47:44,288 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:49:19,841 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:49:19,841 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:49:20,477 | INFO | Stores loaded: 15
+2026-03-06 20:49:20,477 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:49:21,292 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:49:21,292 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:49:22,072 | INFO | [tag=56240] Orders fetched: 6
+2026-03-06 20:49:22,073 | INFO | [TAGS] Split results: GOLF=8 CABINET=6 BOTH=0
+2026-03-06 20:49:22,256 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2049.pdf pages=8
+2026-03-06 20:49:23,351 | INFO | Building HD_SUPPLY PDF for CABINET: orders=1 path=C:\Users\harol\Desktop\packing slip to ftp\exports\__TMP_CABINET_HDSUPPLY_20260306_2049.pdf
+2026-03-06 20:49:23,352 | ERROR | Failed to build HD_SUPPLY PDF for CABINET: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\harol\Desktop\packing slip to ftp\src\app.py", line 102, in build_one_final_pdf
+    result = build_hd_supply_pdf(
+        buckets["HD_SUPPLY"], stores_map, p
+    )
+  File "C:\Users\harol\Desktop\packing slip to ftp\src\pdf\hd_supply.py", line 71, in build_hd_supply_pdf
+    po_val = extract_po_number(order_number) or "N/A"
+             ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\harol\Desktop\packing slip to ftp\src\orders.py", line 32, in extract_po_number
+    adv = order.get("advancedOptions") or {}
+          ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-03-06 20:49:23,392 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_2049.pdf pages=5
+2026-03-06 20:49:44,445 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:50:10,466 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:50:36,502 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:51:02,548 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:54:20,166 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:54:20,167 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:54:20,792 | INFO | Stores loaded: 15
+2026-03-06 20:54:20,792 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:54:21,562 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:54:21,562 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:54:22,314 | INFO | [tag=56240] Orders fetched: 6
+2026-03-06 20:54:22,315 | INFO | [TAGS] Split results: GOLF=8 CABINET=6 BOTH=0
+2026-03-06 20:54:22,504 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2054.pdf pages=8
+2026-03-06 20:54:23,575 | INFO | Building HD_SUPPLY PDF for CABINET: orders=1 path=C:\Users\harol\Desktop\packing slip to ftp\exports\__TMP_CABINET_HDSUPPLY_20260306_2054.pdf
+2026-03-06 20:54:23,577 | INFO | build_hd_supply_pdf returned: 1
+2026-03-06 20:54:23,578 | INFO | Path exists after build: True
+2026-03-06 20:54:23,619 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_2054.pdf pages=6
+2026-03-06 20:54:44,660 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:55:10,692 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:55:36,734 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:56:02,774 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 20:59:15,444 | INFO | ==== Packing Slips Export START ====
+2026-03-06 20:59:15,444 | INFO | TAG_GOLF=56239 TAG_CABINET=56240
+2026-03-06 20:59:16,038 | INFO | Stores loaded: 15
+2026-03-06 20:59:16,038 | INFO | [tag=56239] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:59:16,803 | INFO | [tag=56239] Orders fetched: 8
+2026-03-06 20:59:16,803 | INFO | [tag=56240] Fetch orders/listbytag awaiting_shipment page=1
+2026-03-06 20:59:17,699 | INFO | [tag=56240] Orders fetched: 7
+2026-03-06 20:59:17,700 | INFO | [TAGS] Split results: GOLF=8 CABINET=7 BOTH=0
+2026-03-06 20:59:17,893 | INFO | GOLF FINAL created: PACKINGSLIPS_GOLF_20260306_2059.pdf pages=8
+2026-03-06 20:59:18,945 | INFO | Building HD_SUPPLY PDF for CABINET: orders=1 path=C:\Users\harol\Desktop\packing slip to ftp\exports\__TMP_CABINET_HDSUPPLY_20260306_2059.pdf
+2026-03-06 20:59:18,962 | INFO | build_hd_supply_pdf returned: 1
+2026-03-06 20:59:18,962 | INFO | Path exists after build: True
+2026-03-06 20:59:19,022 | INFO | CABINET FINAL created: PACKINGSLIPS_CABINET_20260306_2059.pdf pages=7
+2026-03-06 20:59:40,076 | WARNING | SFTP upload failed attempt 1: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 21:00:06,125 | WARNING | SFTP upload failed attempt 2: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 21:00:32,163 | WARNING | SFTP upload failed attempt 3: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-03-06 21:00:58,208 | WARNING | SFTP upload failed attempt 4: Unable to connect to 34.204.236.250: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
